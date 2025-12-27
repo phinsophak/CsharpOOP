@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{1F0F73CF-5173-492E-8B9B-0AF3712506BF}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>OOP</RootNamespace>
+    <AssemblyName>OOP</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Animals.cs" />
+    <Compile Include="constructor\parameterized.cs" />
+    <Compile Include="constructor\personConParam.cs" />
+    <Compile Include="constructor\staff.cs" />
+    <Compile Include="constructor\test.cs" />
+    <Compile Include="Encapsulation\Product.cs" />
+    <Compile Include="Inheritance\break_file\exc\Ractangle.cs" />
+    <Compile Include="Inheritance\break_file\exc\Shape.cs" />
+    <Compile Include="Inheritance\break_file\SubClass.cs" />
+    <Compile Include="Inheritance\break_file\SuperClass.cs" />
+    <Compile Include="Inheritance\Constructor\Person.cs" />
+    <Compile Include="Inheritance\Constructor\Staff.cs" />
+    <Compile Include="Inheritance\Exc.cs" />
+    <Compile Include="Inheritance\FinalExc\Cleaner.cs" />
+    <Compile Include="Inheritance\FinalExc\Person.cs" />
+    <Compile Include="Inheritance\FinalExc\Staff.cs" />
+    <Compile Include="Inheritance\FinalExc\Student.cs" />
+    <Compile Include="Inheritance\FinalExc\Teacher.cs" />
+    <Compile Include="Inheritance\Hierarchical\Animals.cs" />
+    <Compile Include="Inheritance\Hierarchical\Cats.cs" />
+    <Compile Include="Inheritance\Hierarchical\Dog.cs" />
+    <Compile Include="Inheritance\Multilevel\OlderBrother.cs" />
+    <Compile Include="Inheritance\Multilevel\YoungerBrother.cs" />
+    <Compile Include="Inheritance\Multilevel\YoungestBrother.cs" />
+    <Compile Include="Inheritance\Students.cs" />
+    <Compile Include="Inheritance\SuperSup.cs" />
+    <Compile Include="Inheritance\Test.cs" />
+    <Compile Include="Polymorphism\Overloading-Constructor\Person.cs" />
+    <Compile Include="Polymorphism\Overloading-Constructor\Student.cs" />
+    <Compile Include="Polymorphism\TestPoly.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RelationshipClass\Category.cs" />
+    <Compile Include="RelationshipClass\Main.cs" />
+    <Compile Include="RelationshipClass\Products.cs" />
+    <Compile Include="static_class\developer.cs" />
+    <Compile Include="Student.cs" />
+    <Compile Include="StudentManagement\Address.cs" />
+    <Compile Include="StudentManagement\Students.cs" />
+    <Compile Include="StudentManagement\Subjects.cs" />
+    <Compile Include="StudentManagement\Teacher.cs" />
+    <Compile Include="StudentManagement\VirtualMain.cs" />
+    <Compile Include="Test1.cs" />
+    <Compile Include="Vehicle.cs" />
+    <Compile Include="VirtualMain.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

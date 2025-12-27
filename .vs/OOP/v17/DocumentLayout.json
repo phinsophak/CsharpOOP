@@ -1,0 +1,754 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\OOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|d:\\c#\\oop\\oop\\polymorphism\\testpoly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\polymorphism\\testpoly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|d:\\c#\\oop\\oop\\polymorphism\\overloading-constructor\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\polymorphism\\overloading-constructor\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|d:\\c#\\oop\\oop\\polymorphism\\overloading-constructor\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\polymorphism\\overloading-constructor\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\inheritance\\finalexc\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\inheritance\\finalexc\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\inheritance\\finalexc\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\inheritance\\finalexc\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\inheritance\\finalexc\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\inheritance\\finalexc\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\inheritance\\finalexc\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\inheritance\\finalexc\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\inheritance\\finalexc\\cleaner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\inheritance\\finalexc\\cleaner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\inheritance\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\inheritance\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\inheritance\\supersup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\inheritance\\supersup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\inheritance\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\inheritance\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\inheritance\\exc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\inheritance\\exc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|d:\\c#\\oop\\oop\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\studentmanagement\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\studentmanagement\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\studentmanagement\\virtualmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\studentmanagement\\virtualmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\studentmanagement\\subjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\studentmanagement\\subjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\studentmanagement\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\studentmanagement\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\inheritance\\hierarchical\\cats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\inheritance\\hierarchical\\cats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\inheritance\\hierarchical\\animals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\inheritance\\hierarchical\\animals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\constructor\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\constructor\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\constructor\\personconparam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\constructor\\personconparam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\constructor\\parameterized.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\constructor\\parameterized.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\inheritance\\constructor\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\inheritance\\constructor\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\inheritance\\hierarchical\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\inheritance\\hierarchical\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\inheritance\\constructor\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\inheritance\\constructor\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\inheritance\\break_file\\exc\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\inheritance\\break_file\\exc\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\inheritance\\break_file\\exc\\ractangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\inheritance\\break_file\\exc\\ractangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\studentmanagement\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\studentmanagement\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\static_class\\developer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\static_class\\developer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\relationshipclass\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\relationshipclass\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\relationshipclass\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\relationshipclass\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\relationshipclass\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\relationshipclass\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\inheritance\\multilevel\\youngestbrother.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\inheritance\\multilevel\\youngestbrother.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\inheritance\\multilevel\\youngerbrother.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\inheritance\\multilevel\\youngerbrother.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\inheritance\\multilevel\\olderbrother.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\inheritance\\multilevel\\olderbrother.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\inheritance\\break_file\\superclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\inheritance\\break_file\\superclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\inheritance\\break_file\\subclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\inheritance\\break_file\\subclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\animals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\animals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\virtualmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\virtualmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\encapsulation\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\encapsulation\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|D:\\C#\\OOP\\oop\\constructor\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0F73CF-5173-492E-8B9B-0AF3712506BF}|OOP\\OOP.csproj|solutionrelative:oop\\constructor\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Person.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Polymorphism\\Overloading-Constructor\\Person.cs",
+              "RelativeDocumentMoniker": "OOP\\Polymorphism\\Overloading-Constructor\\Person.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Polymorphism\\Overloading-Constructor\\Person.cs",
+              "RelativeToolTip": "OOP\\Polymorphism\\Overloading-Constructor\\Person.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T03:29:41.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Polymorphism\\Overloading-Constructor\\Student.cs",
+              "RelativeDocumentMoniker": "OOP\\Polymorphism\\Overloading-Constructor\\Student.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Polymorphism\\Overloading-Constructor\\Student.cs",
+              "RelativeToolTip": "OOP\\Polymorphism\\Overloading-Constructor\\Student.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T03:03:17.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TestPoly.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Polymorphism\\TestPoly.cs",
+              "RelativeDocumentMoniker": "OOP\\Polymorphism\\TestPoly.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Polymorphism\\TestPoly.cs",
+              "RelativeToolTip": "OOP\\Polymorphism\\TestPoly.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T01:29:26.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Person.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Inheritance\\FinalExc\\Person.cs",
+              "RelativeDocumentMoniker": "OOP\\Inheritance\\FinalExc\\Person.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Inheritance\\FinalExc\\Person.cs",
+              "RelativeToolTip": "OOP\\Inheritance\\FinalExc\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T03:04:17.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Cleaner.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Inheritance\\FinalExc\\Cleaner.cs",
+              "RelativeDocumentMoniker": "OOP\\Inheritance\\FinalExc\\Cleaner.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Inheritance\\FinalExc\\Cleaner.cs",
+              "RelativeToolTip": "OOP\\Inheritance\\FinalExc\\Cleaner.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwBIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T03:05:08.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\StudentManagement\\Teacher.cs",
+              "RelativeDocumentMoniker": "OOP\\StudentManagement\\Teacher.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\StudentManagement\\Teacher.cs",
+              "RelativeToolTip": "OOP\\StudentManagement\\Teacher.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAowBIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T03:01:06.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Student.cs",
+              "RelativeDocumentMoniker": "OOP\\Student.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Student.cs",
+              "RelativeToolTip": "OOP\\Student.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T03:29:09.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Exc.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Inheritance\\Exc.cs",
+              "RelativeDocumentMoniker": "OOP\\Inheritance\\Exc.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Inheritance\\Exc.cs",
+              "RelativeToolTip": "OOP\\Inheritance\\Exc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T02:19:29.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Test.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Inheritance\\Test.cs",
+              "RelativeDocumentMoniker": "OOP\\Inheritance\\Test.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Inheritance\\Test.cs",
+              "RelativeToolTip": "OOP\\Inheritance\\Test.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAmwBAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T01:43:25.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SuperSup.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Inheritance\\SuperSup.cs",
+              "RelativeDocumentMoniker": "OOP\\Inheritance\\SuperSup.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Inheritance\\SuperSup.cs",
+              "RelativeToolTip": "OOP\\Inheritance\\SuperSup.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T02:04:17.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Staff.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Inheritance\\FinalExc\\Staff.cs",
+              "RelativeDocumentMoniker": "OOP\\Inheritance\\FinalExc\\Staff.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Inheritance\\FinalExc\\Staff.cs",
+              "RelativeToolTip": "OOP\\Inheritance\\FinalExc\\Staff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T03:04:27.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Inheritance\\FinalExc\\Student.cs",
+              "RelativeDocumentMoniker": "OOP\\Inheritance\\FinalExc\\Student.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Inheritance\\FinalExc\\Student.cs",
+              "RelativeToolTip": "OOP\\Inheritance\\FinalExc\\Student.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T03:04:37.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Inheritance\\FinalExc\\Teacher.cs",
+              "RelativeDocumentMoniker": "OOP\\Inheritance\\FinalExc\\Teacher.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Inheritance\\FinalExc\\Teacher.cs",
+              "RelativeToolTip": "OOP\\Inheritance\\FinalExc\\Teacher.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T03:04:54.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "VirtualMain.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\StudentManagement\\VirtualMain.cs",
+              "RelativeDocumentMoniker": "OOP\\StudentManagement\\VirtualMain.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\StudentManagement\\VirtualMain.cs",
+              "RelativeToolTip": "OOP\\StudentManagement\\VirtualMain.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T03:00:14.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Subjects.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\StudentManagement\\Subjects.cs",
+              "RelativeDocumentMoniker": "OOP\\StudentManagement\\Subjects.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\StudentManagement\\Subjects.cs",
+              "RelativeToolTip": "OOP\\StudentManagement\\Subjects.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T03:00:55.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Students.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\StudentManagement\\Students.cs",
+              "RelativeDocumentMoniker": "OOP\\StudentManagement\\Students.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\StudentManagement\\Students.cs",
+              "RelativeToolTip": "OOP\\StudentManagement\\Students.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T03:00:28.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Students.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Inheritance\\Students.cs",
+              "RelativeDocumentMoniker": "OOP\\Inheritance\\Students.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Inheritance\\Students.cs",
+              "RelativeToolTip": "OOP\\Inheritance\\Students.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T01:20:38.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "staff.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\constructor\\staff.cs",
+              "RelativeDocumentMoniker": "OOP\\constructor\\staff.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\constructor\\staff.cs",
+              "RelativeToolTip": "OOP\\constructor\\staff.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwB4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T03:30:53.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Animals.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Inheritance\\Hierarchical\\Animals.cs",
+              "RelativeDocumentMoniker": "OOP\\Inheritance\\Hierarchical\\Animals.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Inheritance\\Hierarchical\\Animals.cs",
+              "RelativeToolTip": "OOP\\Inheritance\\Hierarchical\\Animals.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T02:11:34.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Cats.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Inheritance\\Hierarchical\\Cats.cs",
+              "RelativeDocumentMoniker": "OOP\\Inheritance\\Hierarchical\\Cats.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Inheritance\\Hierarchical\\Cats.cs",
+              "RelativeToolTip": "OOP\\Inheritance\\Hierarchical\\Cats.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwBQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T02:11:48.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "personConParam.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\constructor\\personConParam.cs",
+              "RelativeDocumentMoniker": "OOP\\constructor\\personConParam.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\constructor\\personConParam.cs",
+              "RelativeToolTip": "OOP\\constructor\\personConParam.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T05:20:50.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "parameterized.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\constructor\\parameterized.cs",
+              "RelativeDocumentMoniker": "OOP\\constructor\\parameterized.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\constructor\\parameterized.cs",
+              "RelativeToolTip": "OOP\\constructor\\parameterized.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T05:20:45.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Staff.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Inheritance\\Constructor\\Staff.cs",
+              "RelativeDocumentMoniker": "OOP\\Inheritance\\Constructor\\Staff.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Inheritance\\Constructor\\Staff.cs",
+              "RelativeToolTip": "OOP\\Inheritance\\Constructor\\Staff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T01:36:03.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Dog.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Inheritance\\Hierarchical\\Dog.cs",
+              "RelativeDocumentMoniker": "OOP\\Inheritance\\Hierarchical\\Dog.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Inheritance\\Hierarchical\\Dog.cs",
+              "RelativeToolTip": "OOP\\Inheritance\\Hierarchical\\Dog.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T02:12:15.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Person.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Inheritance\\Constructor\\Person.cs",
+              "RelativeDocumentMoniker": "OOP\\Inheritance\\Constructor\\Person.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Inheritance\\Constructor\\Person.cs",
+              "RelativeToolTip": "OOP\\Inheritance\\Constructor\\Person.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T01:34:47.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Ractangle.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Inheritance\\break_file\\exc\\Ractangle.cs",
+              "RelativeDocumentMoniker": "OOP\\Inheritance\\break_file\\exc\\Ractangle.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Inheritance\\break_file\\exc\\Ractangle.cs",
+              "RelativeToolTip": "OOP\\Inheritance\\break_file\\exc\\Ractangle.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T03:51:42.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Shape.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Inheritance\\break_file\\exc\\Shape.cs",
+              "RelativeDocumentMoniker": "OOP\\Inheritance\\break_file\\exc\\Shape.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Inheritance\\break_file\\exc\\Shape.cs",
+              "RelativeToolTip": "OOP\\Inheritance\\break_file\\exc\\Shape.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T03:51:22.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Address.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\StudentManagement\\Address.cs",
+              "RelativeDocumentMoniker": "OOP\\StudentManagement\\Address.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\StudentManagement\\Address.cs",
+              "RelativeToolTip": "OOP\\StudentManagement\\Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T03:00:42.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Program.cs",
+              "RelativeDocumentMoniker": "OOP\\Program.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Program.cs",
+              "RelativeToolTip": "OOP\\Program.cs",
+              "ViewState": "AgIAANwAAAAAAAAAAAAQwOkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T01:22:01.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "developer.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\static_class\\developer.cs",
+              "RelativeDocumentMoniker": "OOP\\static_class\\developer.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\static_class\\developer.cs",
+              "RelativeToolTip": "OOP\\static_class\\developer.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwBQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T02:02:57.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Products.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\RelationshipClass\\Products.cs",
+              "RelativeDocumentMoniker": "OOP\\RelationshipClass\\Products.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\RelationshipClass\\Products.cs",
+              "RelativeToolTip": "OOP\\RelationshipClass\\Products.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T02:30:14.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Main.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\RelationshipClass\\Main.cs",
+              "RelativeDocumentMoniker": "OOP\\RelationshipClass\\Main.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\RelationshipClass\\Main.cs",
+              "RelativeToolTip": "OOP\\RelationshipClass\\Main.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T02:44:01.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\RelationshipClass\\Category.cs",
+              "RelativeDocumentMoniker": "OOP\\RelationshipClass\\Category.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\RelationshipClass\\Category.cs",
+              "RelativeToolTip": "OOP\\RelationshipClass\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T02:30:28.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "SuperClass.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Inheritance\\break_file\\SuperClass.cs",
+              "RelativeDocumentMoniker": "OOP\\Inheritance\\break_file\\SuperClass.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Inheritance\\break_file\\SuperClass.cs",
+              "RelativeToolTip": "OOP\\Inheritance\\break_file\\SuperClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T03:14:04.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "SubClass.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Inheritance\\break_file\\SubClass.cs",
+              "RelativeDocumentMoniker": "OOP\\Inheritance\\break_file\\SubClass.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Inheritance\\break_file\\SubClass.cs",
+              "RelativeToolTip": "OOP\\Inheritance\\break_file\\SubClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T03:14:33.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "OlderBrother.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Inheritance\\Multilevel\\OlderBrother.cs",
+              "RelativeDocumentMoniker": "OOP\\Inheritance\\Multilevel\\OlderBrother.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Inheritance\\Multilevel\\OlderBrother.cs",
+              "RelativeToolTip": "OOP\\Inheritance\\Multilevel\\OlderBrother.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T03:20:10.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "YoungerBrother.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Inheritance\\Multilevel\\YoungerBrother.cs",
+              "RelativeDocumentMoniker": "OOP\\Inheritance\\Multilevel\\YoungerBrother.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Inheritance\\Multilevel\\YoungerBrother.cs",
+              "RelativeToolTip": "OOP\\Inheritance\\Multilevel\\YoungerBrother.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T03:30:44.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "YoungestBrother.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Inheritance\\Multilevel\\YoungestBrother.cs",
+              "RelativeDocumentMoniker": "OOP\\Inheritance\\Multilevel\\YoungestBrother.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Inheritance\\Multilevel\\YoungestBrother.cs",
+              "RelativeToolTip": "OOP\\Inheritance\\Multilevel\\YoungestBrother.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T03:31:01.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "VirtualMain.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\VirtualMain.cs",
+              "RelativeDocumentMoniker": "OOP\\VirtualMain.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\VirtualMain.cs",
+              "RelativeToolTip": "OOP\\VirtualMain.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T02:01:42.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Vehicle.cs",
+              "RelativeDocumentMoniker": "OOP\\Vehicle.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Vehicle.cs",
+              "RelativeToolTip": "OOP\\Vehicle.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T01:59:03.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Test1.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Test1.cs",
+              "RelativeDocumentMoniker": "OOP\\Test1.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Test1.cs",
+              "RelativeToolTip": "OOP\\Test1.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwB4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:19:37.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Animals.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Animals.cs",
+              "RelativeDocumentMoniker": "OOP\\Animals.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Animals.cs",
+              "RelativeToolTip": "OOP\\Animals.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T01:30:07.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\Encapsulation\\Product.cs",
+              "RelativeDocumentMoniker": "OOP\\Encapsulation\\Product.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\Encapsulation\\Product.cs",
+              "RelativeToolTip": "OOP\\Encapsulation\\Product.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAYwFwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T23:26:55.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\App.config",
+              "RelativeDocumentMoniker": "OOP\\App.config",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\App.config",
+              "RelativeToolTip": "OOP\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-12T00:36:41.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "test.cs",
+              "DocumentMoniker": "D:\\C#\\OOP\\OOP\\constructor\\test.cs",
+              "RelativeDocumentMoniker": "OOP\\constructor\\test.cs",
+              "ToolTip": "D:\\C#\\OOP\\OOP\\constructor\\test.cs",
+              "RelativeToolTip": "OOP\\constructor\\test.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:22:21.011Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

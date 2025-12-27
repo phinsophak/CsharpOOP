@@ -1,0 +1,8 @@
+D:\C#\OOP\OOP\bin\Debug\OOP.exe.config
+D:\C#\OOP\OOP\bin\Debug\OOP.exe
+D:\C#\OOP\OOP\bin\Debug\OOP.pdb
+D:\C#\OOP\OOP\obj\Debug\OOP.csproj.AssemblyReference.cache
+D:\C#\OOP\OOP\obj\Debug\OOP.csproj.CoreCompileInputs.cache
+D:\C#\OOP\OOP\obj\Debug\OOP.exe
+D:\C#\OOP\OOP\obj\Debug\OOP.pdb
+D:\C#\OOP\OOP\obj\Debug\OOP.exe.config
